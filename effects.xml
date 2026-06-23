@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<effects>
+	<effect name="off">
+		<part />
+	</effect>
+	<effect name="redhead">
+		<part red="on"/>
+	</effect>
+	<effect name="redheart">
+		<part red="on" heart="on"/>
+	</effect>
+	<effect name="bluehead">
+		<part blue="on"/>
+	</effect>
+	<effect name="blueheart">
+		<part blue="on" heart="on"/>
+	</effect>
+	<effect name="greenhead">
+		<part green="on"/>
+	</effect>
+	<effect name="greenheart">
+		<part green="on" heart="on"/>
+	</effect>
+	<effect name="cyanhead">
+		<part blue="on" green="on"/>
+	</effect>
+	<effect name="magentahead">
+		<part red="on" blue="on"/>
+	</effect>
+	<effect name="yellowhead">
+		<part red="on" green="on"/>
+	</effect>
+	<effect name="whitehead">
+		<part red="on" green="on" blue="on"/>
+	</effect>
+	<effect name="cyanheart">
+		<part blue="on" green="on" heart="on"/>
+	</effect>
+	<effect name="magentaheart">
+		<part red="on" blue="on" heart="on"/>
+	</effect>
+	<effect name="yellowheart">
+		<part red="on" green="on" heart="on"/>
+	</effect>
+	<effect name="whiteheart">
+		<part red="on" green="on" blue="on" heart="on"/>
+	</effect>
+	<effect name="testrun">
+		<part duration="2000" heart="off" red="off" green="off" blue="off" wiggle="off" flap="on"/>
+		<part duration="2000" heart="off" red="off" green="off" blue="off" wiggle="on" flap="off"/>
+		<part duration="2000" heart="off" red="off" green="off" blue="on" wiggle="off" flap="off"/>
+		<part duration="2000" heart="off" red="off" green="on" blue="off" wiggle="off" flap="off"/>
+		<part duration="2000" heart="off" red="on" green="off" blue="off" wiggle="off" flap="off"/>
+		<part duration="2000" heart="on" red="off" green="off" blue="off" wiggle="off" flap="off"/>
+	</effect>
+	<effect name="private_message">
+		<part duration="600" flap="on" green="on"/>
+		<part green="on" />
+	</effect>
+	<effect name="private_message_heart">
+		<part duration="600" flap="on" green="on" heart="on"/>
+		<part green="on" heart="on"/>
+	</effect>
+</effects>
